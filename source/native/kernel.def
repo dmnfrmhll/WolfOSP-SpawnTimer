@@ -1,0 +1,8 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+OpenFileMappingA
+MapViewOfFile
+CloseHandle
+UnmapViewOfFile
+GetTickCount
+GetCurrentProcessId

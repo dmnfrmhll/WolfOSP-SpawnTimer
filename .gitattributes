@@ -1,0 +1,8 @@
+* text=auto
+*.exe binary
+*.dll binary
+*.png binary
+*.ico binary
+*.dat binary
+*.tga binary
+source/assets/** -text

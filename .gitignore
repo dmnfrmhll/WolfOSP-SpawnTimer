@@ -1,0 +1,16 @@
+/build/
+/vendor/
+*.ini
+*.ini.*
+*.log
+*.dm_*
+*.cfg
+*.exe
+*.zip
+!/release/WolfOSP-SpawnTimer.exe
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+/source/build/
+/source/vendor/

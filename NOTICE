@@ -1,0 +1,47 @@
+WolfOSP SpawnTimer - Third-party notices and legal information
+=============================================================
+
+1. No game files are included
+-----------------------------
+This repository contains no Return to Castle Wolfenstein or WolfOSP game
+executables, maps, textures, fonts, sounds, or other game assets. The software
+is an independent companion tool that runs alongside a legitimately owned,
+separately installed copy of WolfOSP.x86.exe. The launcher uses only the
+system font for its own UI.
+
+"Return to Castle Wolfenstein", "Wolfenstein", "WolfOSP", and related names
+and marks are trademarks or property of their respective owners. This project
+is not affiliated with, endorsed by, or sponsored by those owners.
+
+2. Bundled third-party components
+---------------------------------
+* source/native/vulkan_core.h, vk_platform.h, vk_layer.h
+  Copyright (c) 2014-2021 The Khronos Group Inc., Valve Corporation, LunarG, Inc.
+  Licensed under the Apache License, Version 2.0. Full text in
+  source/licenses/Apache-2.0.txt.
+
+* source/assets/SpawnHUD.dll
+  Compiled from source/native/timer.c by source/native/build-native.ps1.
+  The source code for this binary is included in this repository.
+
+* source/assets/PopArt.png, source/assets/Wolf.ico
+  Launcher banner artwork and icon supplied with this project.
+
+3. Optional external software (not bundled)
+-------------------------------------------
+* RivaTuner Statistics Server (RTSS) is recommended only for OpenGL1 and Rend2
+  renderers. It is downloaded separately from its official publisher and is
+  not redistributed here.
+
+4. Fair use and server rules
+----------------------------
+This tool reads local demo/log/screen data to display spawn countdowns and to
+send a team-chat message when you press a key. It does not modify game files
+or memory. Overlays and spawn timing may be restricted by individual server
+rules; use them only where permitted. You are responsible for complying with
+the rules of the servers and communities you play on.
+
+5. Reporting an issue
+---------------------
+If you believe any file in this repository infringes your rights, open an
+issue so the file can be reviewed and removed promptly.

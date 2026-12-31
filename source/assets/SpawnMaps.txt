@@ -1,0 +1,157 @@
+RTCW multiplayer spawn intervals in seconds
+Read from local map scripts on 23 December 2026.
+Server settings can override either team. Use the live reinforcement counter when it differs.
+These are wave intervals. Your wait depends on when you enter the queue.
+
+Map scripts (37)
+
+Map                         Axis  Allies   Source archive and script
+bd_bunker_b2                  30      25   bd_bunker_b2.pk3 / maps/bd_bunker_b2.script
+bp_badplace                    3       3   bp_badplace.pk3 / maps/bp_badplace.script
+bp_valhalla                    5       5   bp_valhalla.pk3 / maps/bp_valhalla.script
+braundorf_b5                  30      20   braundorf_b5_rtcw.pk3 / maps/braundorf_b5.script
+dzm_trickjump                  5       5   dzm_trickjump.pk3 / maps/dzm_trickjump.script
+frostafari_revamped_b3        30      30   frostafari_revamped_b3.pk3 / maps/frostafari_revamped_b3.script
+goldrush_b2                   21      30   goldrush_b2.pk3 / maps/goldrush_b2.script
+kungfugrip                    17      37   mp_pak_kungfugrip.pk3 / maps/kungfugrip.script
+mp_assault                    30      40   mp_pak0.pk3 / maps/mp_assault.script
+mp_base                       30      20   mp_pak0.pk3 / maps/mp_base.script
+mp_basement                    3       3   mp_basement.pk3 / maps/mp_basement.script
+mp_beach                      40      30   mp_pak0.pk3 / maps/mp_beach.script
+mp_castle                     20      15   mp_pak0.pk3 / maps/mp_castle.script
+mp_chateau                    35      20   mp_pakmaps3.pk3 / maps/mp_chateau.script
+mp_dam                        25      20   mp_pakmaps5.pk3 / maps/mp_dam.script
+mp_depot                      30      30   mp_pak0.pk3 / maps/mp_depot.script
+mp_ice                        30      30   mp_pakmaps1.pk3 / maps/mp_ice.script
+mp_keep                       20      30   mp_pakmaps2.pk3 / maps/mp_keep.script
+mp_password2                  30      30   mp_password2_v1.pk3 / maps/mp_password2.script
+mp_rocket                     20      15   mp_pakmaps6.pk3 / maps/mp_rocket.script
+mp_sub                        35      20   mp_pak0.pk3 / maps/mp_sub.script
+mp_tram                       30      20   mp_pakmaps4.pk3 / maps/mp_tram.script
+mp_village                    30      30   mp_pak0.pk3 / maps/mp_village.script
+strayjump1                     3       3   strayjump1.pk3 / maps/strayjump1.script
+supplydepot_b2                30      20   supplydepot_b2_fixed.pk3 / maps/supplydepot_b2.script
+te_adlernest_b1               30      25   te_adlernest_b1.pk3 / maps/te_adlernest_b1.script
+te_cipher_b2                  30      27   te_cipher_b2.pk3 / maps/te_cipher_b2.script
+te_cipher_b5                  30      25   te_cipher_b5.pk3 / maps/te_cipher_b5.script
+te_complex_b1                 30      23   te_complex_b1.pk3 / maps/te_complex_b1.script
+te_delivery_b1                30      20   te_delivery_b1.pk3 / maps/te_delivery_b1.script
+te_escape2                    30      20   te_escape2.pk3 / maps/te_escape2.script
+te_frostbite                  30      30   te_frostbite.pk3 / maps/te_frostbite.script
+te_nordic_b2                  30      21   te_nordic_b2.pk3 / maps/te_nordic_b2.script
+te_pacific2                   20      20   te_pacific2.pk3 / maps/te_pacific2.script
+te_ufo                        32      26   ufo_homiefix.pk3 / maps/te_ufo.script
+tram2                         20      30   tram2.pk3 / maps/tram2.script
+tundra_rush_beta              38      18   tundra_rush_beta.pk3 / maps/tundra_rush_beta.script
+
+Checkpoint variants (10)
+
+Map                         Axis  Allies   Source archive and script
+kungfugrip_cp                 30      30   mp_pak_kungfugrip.pk3 / maps/kungfugrip_cp.script
+mp_assault_cp                 30      30   mp_pak0.pk3 / maps/mp_assault_cp.script
+mp_base_cp                    30      30   mp_pak0.pk3 / maps/mp_base_cp.script
+mp_dam_cp                     20      20   mp_pakmaps5.pk3 / maps/mp_dam_cp.script
+mp_depot_cp                   30      30   mp_pak0.pk3 / maps/mp_depot_cp.script
+mp_destruction_cp             30      30   mp_pak0.pk3 / maps/mp_destruction_cp.script
+mp_ice_cp                     20      20   mp_pakmaps1.pk3 / maps/mp_ice_cp.script
+mp_sub_cp                     30      30   mp_pak0.pk3 / maps/mp_sub_cp.script
+mp_trenchtoast_cp             30      30   mp_pakmaps0.pk3 / maps/mp_trenchtoast_cp.script
+mp_village_cp                 30      30   mp_pak0.pk3 / maps/mp_village_cp.script
+
+Only checkpoint scripts were found for mp_trenchtoast and mp_destruction.
+Override variables: g_userAxisRespawnTime and g_userAlliedRespawnTime.
+https://github.com/id-Software/RTCW-MP/blob/master/src/game/g_script_actions.c#L1011-L1056
+
+Additional RTCW scripts (58) from https://rtcwpro.com/maps/
+Map                         Axis  Allies   Archive and script
+_kungfugrip                   17      37   te_kungfugrip.pk3 / maps/_kungfugrip.script
+_kungfugrip_cp                30      30   te_kungfugrip.pk3 / maps/_kungfugrip_cp.script
+adlernest_b4                  30      25   adlernest_b4.pk3 / maps/adlernest_b4.script
+adlernest_b5                  30      25   adlernest_b5.pk3 / maps/adlernest_b5.script
+adlernest_b5_rtcwpro          30      25   adlernest_b5_rtcwpro.pk3 / maps/adlernest_b5_rtcwpro.script
+braundorf_b6                  30      25   braundorf_b6.pk3 / maps/braundorf_b6.script
+braundorf_b7                  30      25   braundorf_b7.pk3 / maps/braundorf_b7.script
+castle2_b1                    20      30   castle2_b1.pk3 / maps/castle2_b1.script
+castle2_b2                    20      30   castle2_b2.pk3 / maps/castle2_b2.script
+frostafari                    30      30   Frostafari.pk3 / maps/Frostafari.script
+frostafari_b9                 30      30   frostafari_b9.pk3 / maps/frostafari_b9.script
+frostafari_revamped           30      30   frostafari_revamped.pk3 / maps/frostafari_revamped.script
+frostbite                     30      30   Frostbite.pk3 / maps/frostbite.script
+goldrush_b1                   25      30   goldrush_b1.pk3 / maps/goldrush_b1.script
+mp_brewdog_bunker_a1          30      30   mp_brewdog_bunker_a1.pk3 / maps/mp_brewdog_bunker_a1.script
+mp_castle2                    20      15   mp_castle2.pk3 / maps/mp_castle2.script
+mp_delivery                   20      20   mp_delivery.pk3 / MAPS/mp_delivery.script
+mp_escape                     35      30   mp_escape.pk3 / maps/mp_escape.script
+mp_escape_be                  30      35   mp_escape.pk3 / maps/mp_escape_be.script
+mp_frostbite                  30      30   mp_frostbite.pk3 / maps/mp_frostbite.script
+mp_sub2_b1                    30      20   mp_sub2_b1.pk3 / maps/mp_sub2_b1.script
+mp_tundra                     40      30   mp_tundra.pk3 / maps/mp_tundra.script
+mp_ufo                        26      26   mp_ufo.pk3 / maps/mp_ufo.script
+oasis_a1                      40      25   oasis_a1.pk3 / maps/oasis_a1.script
+oasis_a2                      40      25   oasis_a2.pk3 / maps/oasis_a2.script
+oasis_b1                      40      25   oasis_b1.pk3 / maps/oasis_b1.script
+password2                     30      30   password2_v12.pk3 / maps/password2.script
+radar_b1                      30      30   radar_b1.pk3 / maps/radar_b1.script
+radar_b2                      30      20   radar_b2.pk3 / maps/radar_b2.script
+radar_b3                      30      20   radar_b3.pk3 / maps/radar_b3.script
+radar_b4                      20      30   radar_b4.pk3 / maps/radar_b4.script
+rocket2_b1                    30      20   rocket2_b1.pk3 / maps/rocket2_b1.script
+rocket2_b2                    30      20   rocket2_b2.pk3 / maps/rocket2_b2.script
+rocket2_b3                    30      20   rocket2_b3.pk3 / maps/rocket2_b3.script
+sub2_b4                       35      20   sub2_b4.pk3 / maps/sub2_b4.script
+sub2_b5                       35      20   sub2_b5.pk3 / maps/sub2_b5.script
+sub2_b6                       30      20   sub2_b6.pk3 / maps/sub2_b6.script
+sub2_b7                       30      25   sub2_b7.pk3 / maps/sub2_b7.script
+sub2_b8                       30      25   sub2_b8.pk3 / maps/sub2_b8.script
+te_bremen_b1                  30      20   te_bremen_b1.pk3 / maps/te_bremen_b1.script
+te_castle                     30      20   te_castle.pk3 / maps/te_castle.script
+te_chateau                    30      20   te_chateau.pk3 / maps/te_chateau.script
+te_escape                     32      22   te_escape.pk3 / maps/te_escape.script
+te_ice                        30      30   te_ice.pk3 / maps/te_ice.script
+te_ice_cp                     20      20   te_ice.pk3 / maps/te_ice_cp.script
+te_kungfugrip                 17      37   te_kungfugrip.pk3 / maps/te_kungfugrip.script
+te_kungfugrip_cp              30      30   te_kungfugrip.pk3 / maps/te_kungfugrip_cp.script
+te_operation_b1               25      30   te_operation_b1.pk3 / maps/te_operation_b1.script
+te_operation_b2               25      30   te_operation_b2.pk3 / maps/te_operation_b2.script
+te_operation_b3               25      30   te_operation_b3.pk3 / maps/te_operation_b3.script
+te_operation_b4               25      30   te_operation_b4.pk3 / maps/te_operation_b4.script
+te_radar_b1                   20      30   te_radar_b1.pk3 / maps/te_radar_b1.script
+te_sub                        30      25   te_sub.pk3 / maps/te_sub.script
+te_tundra                     40      30   TE_Tundra.pk3 / maps/te_tundra.script
+te_tundrab2                   40      30   TE_TundraB2.pk3 / maps/TE_Tundrab2.script
+tram2_b3                      20      30   tram2_b3.pk3 / maps/tram2_b3.script
+tram2_b4                      20      30   tram2_b4.pk3 / maps/tram2_b4.script
+tram2_b5                      20      30   tram2_b5.pk3 / maps/tram2_b5.script
+
+Short names (fallback versions). User list numbers are labels only.
+Map                         Axis  Allies   Based on              Label
+adlernest                     30      25   te_adlernest_b1        1
+assault                       30      40   mp_assault             3
+base                          30      20   mp_base                2
+beach                         40      30   mp_beach               3
+braundorf                     30      20   braundorf_b5           2
+bremen                        30      20   te_bremen_b1           2
+brewdog                       30      30   mp_brewdog_bunker_a1   3
+castle                        20      15   mp_castle              3
+castle2                       20      30   castle2_b2             3
+chateau                       35      20   mp_chateau             2
+cipher                        30      25   te_cipher_b5           1
+delivery                      30      20   te_delivery_b1         1
+escape                        30      20   te_escape2             3
+goldrush                      21      30   goldrush_b2            3
+ice                           30      30   mp_ice                 2
+keep                          20      30   mp_keep                2
+nordic                        30      21   te_nordic_b2           3
+oasis                         40      25   oasis_b1               3
+operation                     25      30   te_operation_b4        2
+password                      30      30   mp_password2           2
+radar                         20      30   radar_b4               3
+rocket2                       30      20   rocket2_b3             3
+sub                           35      20   mp_sub                 3
+sub2                          30      25   sub2_b8                3
+ufo                           32      26   te_ufo                 2
+village                       30      30   mp_village             1
+tundra                        40      30   te_tundra              2
+
+Requested names and labels
+adlernest:1,assault:3,base:2,beach:3,braundorf:2,bremen:2,brewdog:3,castle:3,castle2:3,chateau:2,cipher:1,delivery:1,escape:3,frostbite:2,frostafari:3,goldrush:3,ice:2,keep:2,kungfugrip:3,nordic:3,oasis:3,operation:2,password:2,radar:3,rocket2:3,sub:3,sub2:3,tram2:3,ufo:2,village:1,tundra:2
