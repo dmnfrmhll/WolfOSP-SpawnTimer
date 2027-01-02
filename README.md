@@ -1,6 +1,6 @@
 # WolfOSP SpawnTimer
 
-[![Download EXE](https://img.shields.io/badge/Download-WolfOSP--SpawnTimer.exe-brightgreen?style=for-the-badge)](release/WolfOSP-SpawnTimer.exe?raw=true)
+[![Download EXE](https://img.shields.io/badge/Download-WolfOSP--SpawnTimer.exe-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/dmnfrmhll/WolfOSP-SpawnTimer/main/release/WolfOSP-SpawnTimer.exe)
 [![Source code](https://img.shields.io/badge/Inspect-source%20code-blue?style=for-the-badge)](source/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -8,7 +8,7 @@
 spawn; red shows the enemy's next spawn.
 
 > **Looking for the program?** The single file you need is
-> **[WolfOSP-SpawnTimer.exe](release/WolfOSP-SpawnTimer.exe?raw=true)** in the
+> **[WolfOSP-SpawnTimer.exe](https://raw.githubusercontent.com/dmnfrmhll/WolfOSP-SpawnTimer/main/release/WolfOSP-SpawnTimer.exe)** in the
 > `release/` folder (also attached to the
 > [latest GitHub Release](../../releases/latest)). No installer, no extra files
 > to download.
@@ -39,7 +39,7 @@ is not found automatically, then click **RUN GAME**.*
 
 ## Start playing
 
-1. **Download [WolfOSP-SpawnTimer.exe](release/WolfOSP-SpawnTimer.exe?raw=true)**.
+1. **Download [WolfOSP-SpawnTimer.exe](https://raw.githubusercontent.com/dmnfrmhll/WolfOSP-SpawnTimer/main/release/WolfOSP-SpawnTimer.exe)**.
    If GitHub shows a file preview instead of saving it, click **Download raw file**.
    You only need the EXE from this repository.
 2. **Vulkan** works with the built-in overlay (no extra tools). For **OpenGL1 or
