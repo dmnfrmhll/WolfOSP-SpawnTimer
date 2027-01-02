@@ -1,6 +1,6 @@
 # Read the code
 
-[Download the Windows EXE](../release/WolfOSP-SpawnTimer.exe?raw=true) · [Player instructions](../README.md) · [Download the interactive guide](docs/Guide.html?raw=true)
+[Download the Windows EXE](https://raw.githubusercontent.com/dmnfrmhll/WolfOSP-SpawnTimer/main/release/WolfOSP-SpawnTimer.exe) · [Player instructions](../README.md) · [Download the interactive guide](docs/Guide.html?raw=true)
 
 ## Where to start
 
